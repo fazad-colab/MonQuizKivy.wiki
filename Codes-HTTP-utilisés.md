@@ -1,4 +1,5 @@
-#Codes HTTP utilisés
+# Codes HTTP utilisés
+
 · 200 — succès
 · 400 — requête invalide
 · 401 — jeton manquant / expiré
