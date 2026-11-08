@@ -1,5 +1,5 @@
 # Codes HTTP utilisés
-:· 200 — succès
+· 200 — succès
 · 400 — requête invalide
 · 401 — jeton manquant / expiré
 · 403 — identité ≠ jeton, ou hôte requis
